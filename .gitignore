@@ -1,0 +1,8 @@
+# Environnement virtuel
+env/
+__pycache__/
+*.pyc
+
+# Données volumineuses (~80-95 Mo chacune) : non versionnées
+cleaning/*.csv
+!cleaning/DescriptionDataCoSupplyChain.csv
